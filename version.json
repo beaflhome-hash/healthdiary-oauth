@@ -1,0 +1,6 @@
+{
+  "versionName": "1.3.1",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/beaflhome-hash/healthdiary-oauth/releases/download/v1.3.1/HealthDiary-v1.3.1.apk",
+  "changelog": "新增自动更新功能\n修复华为OAuth回调问题"
+}
